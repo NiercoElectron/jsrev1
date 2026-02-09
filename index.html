@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+</head>
+<body>
+    <header>
+        <h1>To-Do List</h1>
+    </header>
+    <main>
+        <p label for="Tarefa">Tarefa:
+            <input type="text" name="Tarefa" id="task">
+        </p>
+        <button id="btn-adicionar" onclick="adicionarTarefa()">Adicionar Tarefa</button>
+        <button id="btn-remover" onclick="removerTarefa()">Remover Tarefa</button>
+        <p id="lista"></p>
+    </main>
+    <script src="./src/js/index.js"></script>
+</body>
+</html>
